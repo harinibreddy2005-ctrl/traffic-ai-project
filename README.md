@@ -38,6 +38,27 @@ traffic-ai-project/
   - Route planner
   - Color-coded status cards and congestion trend chart
 
+## Tech Stack
+
+### Frontend
+- React
+- Vite
+- JavaScript
+- CSS
+
+### Backend
+- Flask
+- Python
+
+### APIs
+- Open-Meteo API
+- TomTom Traffic Flow API (optional)
+
+### AI & Simulation
+- Traffic Simulation
+- Driver Behavior Prediction
+- Route Recommendation System
+
 ## Backend APIs (Flask)
 
 Base URL: `http://localhost:5000`
@@ -133,3 +154,11 @@ Frontend runs at `http://localhost:5173` (default Vite port).
 3. In the UI, check **Use TomTom live traffic (TOMTOM_API_KEY)**.
 
 The API used is TomTom **Traffic Flow — Flow segment data** (`flowSegmentData`). If the key is missing or the request fails, the backend keeps **simulation** traffic and puts the reason in `meta.traffic_note` (also shown in the dashboard source strip).
+## Future Enhancements
+
+- Integration with real-time CCTV feeds
+- Machine learning models trained on real traffic datasets
+- Adaptive traffic signal optimization
+- Historical traffic analytics dashboard
+- Emergency vehicle priority routing
+- Multi-city traffic network support
